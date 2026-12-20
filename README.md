@@ -7,11 +7,9 @@
 
 
 
+ <div align="center">
 
-<div align="center">
-
-# 𓆩 ִ ࣪ ˖ ࣪ ᨰꫀᥣᥴ᥆ꩇꫀ ! ᰔ ִ ׄ 𓆪
-
+# 𓆩 ִ ࣪ ˖ ࣪ ᨰꫀᥣᥴꫀ ! ᰔ ִ ׄ 𓆪
 
 ✧ ─────── ˚₊‧꒰ა ♡ ໒꒱ ‧₊˚─────── ✧
 
@@ -21,13 +19,13 @@
 
 <table align="center" width="100%">
 <tr>
-<td align="center" width="25%">
+<td align="center" width="33%">
 <details>
-<summary>🤍 About</summary>
+<summary>🤍 About me</summary>
 
 <br>
 
-**𓆩♡𓆪 About me**
+**𓆩♡𓆪 A little about me**
 
 Hello:>! I'm **Yeva** (she/her).
 
@@ -37,52 +35,35 @@ I adore nature, beautiful details and all the little things that make life speci
 
 ♡ Always spreading kindness.
 
+♡ If you'd like to know more about me, feel free to check out my pages through the links!
+
 </details>
 </td>
 
-<td align="center" width="25%">
+<td align="center" width="33%">
 <details>
-<summary>🪽 Interests</summary>
+<summary>🪽 Before you interact</summary>
 
 <br>
 
-**𓆩♡𓆪 Things I love**
+**𓆩♡𓆪 A few things about me**
 
-୨ৎ Nature
+♡ You're always welcome to interact with me! I appreciate kindness, politeness and respect.
 
-୨ৎ Drawing & art
+♡ I love discovering little beautiful things in everyday life.
 
-୨ৎ Anime
+♡ I can be quite talkative or rather quiet, depending on my mood.
 
-୨ৎ Fictional worlds
+♡ I enjoy creative things, nature and exploring new ideas.
 
-୨ৎ Beautiful details
+♡ I love meaningful conversations and making new friends.
 
-୨ৎ Discovering new interests
-
-</details>
-</td>
-
-<td align="center" width="25%">
-<details>
-<summary>୨ৎ Friends</summary>
-
-<br>
-
-**𓆩♡𓆪 Let's connect**
-
-♡ Friendship: Welcome!
-
-♡ DMs: Feel free to say hello.
-
-♡ Collaborations: I'd love to!
-
-♡ Shared interests: Tell me about them!
+♡ Don't hesitate to say hello! :>
 
 </details>
 </td>
 
-<td align="center" width="25%">
+<td align="center" width="33%">
 <details>
 <summary>☁ Do not interact</summary>
 
@@ -106,7 +87,6 @@ I adore nature, beautiful details and all the little things that make life speci
 </table>
 
 <br>
-
   
 <p align="center">
 <img width="736" height="491" alt="Bild 3" src="https://github.com/user-attachments/assets/aa415a9c-f810-466e-b556-a09fe9036c4e" />
