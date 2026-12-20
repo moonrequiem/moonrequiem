@@ -21,11 +21,11 @@
 <tr>
 <td align="center" width="33%">
 <details>
-<summary>🤍 About me</summary>
+<summary>🤍 ABT ME</summary>
 
 <br>
 
-**𓆩♡𓆪 A little about me**
+**𓆩♡𓆪 a little about me**
 
 Hello:>! I'm **Yeva** (she/her).
 
@@ -42,11 +42,11 @@ I adore nature, beautiful details and all the little things that make life speci
 
 <td align="center" width="33%">
 <details>
-<summary>🪽 Before you interact</summary>
+<summary>🪽 BYI</summary>
 
 <br>
 
-**𓆩♡𓆪 A few things about me**
+**𓆩♡𓆪 before you interact!**
 
 ♡ You're always welcome to interact with me! I appreciate kindness, politeness and respect.
 
@@ -65,13 +65,13 @@ I adore nature, beautiful details and all the little things that make life speci
 
 <td align="center" width="33%">
 <details>
-<summary>☁ Do not interact</summary>
+<summary>☁ DNI</summary>
 
 <br>
 
-**𓆩♡𓆪 Please respect my boundaries**
+**𓆩♡𓆪 Please DON'T interact**
 
-♡ Basic DNI criteria
+(Basic DNI criteria)
 
 ♡ Disrespectful people
 
