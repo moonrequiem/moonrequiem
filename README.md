@@ -101,7 +101,7 @@ I adore nature, beautiful details and all the little things that make life speci
 
 </a>
 
-* a song beneath the moonlight ⏾⋆.˚ *
+* a song beneath the moonlight perhaps . . .  *
 
 </div>
 
@@ -121,7 +121,7 @@ I adore nature, beautiful details and all the little things that make life speci
   <img width="200" height="200" alt="tumblr_a6025c15441778b7b0336afdd5b1e542_42e890e9_400" src="https://github.com/user-attachments/assets/d4559414-db85-4bc9-b156-514e8e9b319b" />
 
 <p align="center">  
-  ✧ ─────── ୨ৎ ─────── ✧
+  ✧ ─────── ⏾ ─────── ✧
   
 <p align="center">  
 ✦ Thank you for visiting my Github. Stay safe! ✦
