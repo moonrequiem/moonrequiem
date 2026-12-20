@@ -42,7 +42,7 @@ I adore nature, beautiful details and all the little things that make life speci
 
 <td align="center" width="33%">
 <details>
-<summary>🪽𝐁𝐘𝐈</summary>
+<summary>🪽 𝐁𝐘𝐈</summary>
 
 <br>
 
