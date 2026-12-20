@@ -158,4 +158,5 @@ I adore nature, beautiful details and all the little things that make life speci
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 <p align="center">
-<img width="2048" height="272" alt="columbina_lace_turned" src="https://github.com/user-attachments/assets/2f3c2b57-dd3f-4904-b28a-783e0a3ff20d" />
+<img width="1600" height="120" alt="tumblr_b99d7afecb1a9e2c41c7748e420bb0ad_ddc3ebd0_2048" src="https://github.com/user-attachments/assets/b68cb37a-4a6f-4a21-b67e-f9ddd301c800" />
+
