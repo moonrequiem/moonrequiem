@@ -21,7 +21,7 @@
 <tr>
 <td align="center" width="33%">
 <details>
-<summary>🤍ABT ME</summary>
+<summary>🤍𝐌𝐄</summary>
 
 <br>
 
@@ -42,7 +42,7 @@ I adore nature, beautiful details and all the little things that make life speci
 
 <td align="center" width="33%">
 <details>
-<summary>🪽 BYI</summary>
+<summary>🪽𝐁𝐘𝐈</summary>
 
 <br>
 
@@ -65,7 +65,7 @@ I adore nature, beautiful details and all the little things that make life speci
 
 <td align="center" width="33%">
 <details>
-<summary>☁ DNI</summary>
+<summary>☁𝐃𝐍𝐈</summary>
 
 <br>
 
