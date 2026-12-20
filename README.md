@@ -138,8 +138,9 @@ I adore nature, beautiful details and all the little things that make life speci
 
 
   
-<p align="center">
-  <img width="600" height="50" alt="tumblr_1578f54c55f8b4f39da564426883972f_84373475_640" src="https://github.com/user-attachments/assets/b877c3d7-62e9-488c-9970-b5453f5cd60a" />
+
+<p align="center">  
+  <img width="200" height="200" alt="tumblr_a6025c15441778b7b0336afdd5b1e542_42e890e9_400" src="https://github.com/user-attachments/assets/d4559414-db85-4bc9-b156-514e8e9b319b" />
 
 <p align="center">  
   ✧ ─────── ୨ৎ ─────── ✧
@@ -148,8 +149,6 @@ I adore nature, beautiful details and all the little things that make life speci
 **Thank you for visiting my Github heaven.**
 
 
-<p align="center">  
-  <img width="400" height="400" alt="tumblr_a6025c15441778b7b0336afdd5b1e542_42e890e9_400" src="https://github.com/user-attachments/assets/d4559414-db85-4bc9-b156-514e8e9b319b" />
 
 
 
