@@ -6,7 +6,6 @@
 <img width="1337" height="193" alt="tumblr_f17e963024e8e6b39a4ad96b61590b71_acb8e69d_2048" src="https://github.com/user-attachments/assets/23c407eb-1415-4e9d-a534-e373f3ada5ec" />
 
 
-
  <div align="center">
 
 # 𓆩 ִ ࣪ ˖ ࣪ ᨰꫀᥣᥴome ! ᰔ ִ ׄ 𓆪
@@ -21,11 +20,11 @@
 <tr>
 <td align="center" width="33%">
 <details>
-<summary>𝐌𝐄</summary>
+<summary>🤍𝐌𝐄</summary>
 
 <br>
 
-**𓆩♡𓆪 a little about me**
+**𓆩♡𓆪 A little about me**
 
 Hello:>! I'm **Yeva** (she/her).
 
@@ -42,11 +41,11 @@ I adore nature, beautiful details and all the little things that make life speci
 
 <td align="center" width="33%">
 <details>
-<summary>𝐁𝐘𝐈</summary>
+<summary>🪽𝐁𝐘𝐈</summary>
 
 <br>
 
-**𓆩♡𓆪 before you interact!**
+**𓆩♡𓆪 Before you interact gtk :) I guess:**
 
 ♡ You're always welcome to interact with me! I appreciate kindness, politeness and respect.
 
@@ -65,11 +64,11 @@ I adore nature, beautiful details and all the little things that make life speci
 
 <td align="center" width="33%">
 <details>
-<summary>𝐃𝐍𝐈</summary>
+<summary>☁ 𝐃𝐍𝐈t</summary>
 
 <br>
 
-**𓆩♡𓆪 Please DON'T interact**
+**𓆩♡𓆪 Please DO NOT interact**
 
 (Basic DNI criteria)
 
