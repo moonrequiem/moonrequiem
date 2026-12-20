@@ -1,5 +1,4 @@
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=moonrequiem&label=VISITORS&color=FFFFFF&style=flat-square" />
+
 <p align="center">
 <img width="1000" height="64" alt="tumblr_ef53d5b45f566d1ae98ea7be7acc5ec2_21157367_1280" src="https://github.com/user-attachments/assets/244893fd-a262-41e7-b67f-82c3cb3b1dc8" />
 
@@ -10,6 +9,9 @@
  <div align="center">
 
 #  ִ ࣪ ˖ ࣪ ᨰꫀᥣᥴome ! ᰔ ִ ׄ 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=moonrequiem&label=VISITORS&color=FFFFFF&style=flat-square" />
+
 
 ✧ ─────── ‧₊˚♪ ☾ 𝄞₊˚⊹ ─────── ✧
 </p>
