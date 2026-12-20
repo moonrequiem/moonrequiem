@@ -21,7 +21,7 @@
 <tr>
 <td align="center" width="33%">
 <details>
-<summary>🤍 ABT ME</summary>
+<summary>🤍ABT ME</summary>
 
 <br>
 
