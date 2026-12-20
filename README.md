@@ -109,7 +109,7 @@ I adore nature, beautiful details and all the little things that make life speci
 <br>
 
   
-
+<p align="center">
 <img width="736" height="491" alt="Bild 3" src="https://github.com/user-attachments/assets/aa415a9c-f810-466e-b556-a09fe9036c4e" />
 
 
