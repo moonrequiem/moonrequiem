@@ -11,7 +11,9 @@
 #  ִ ࣪ ˖ ࣪ ᨰꫀᥣᥴome ! ᰔ ִ ׄ 
 
 ✧ ─────── ‧₊˚♪ ☾ 𝄞₊˚⊹ ─────── ✧
-
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=moonrequiem&label=VISITORS&color=FFFFFF&style=flat-square" />
+</p>
 </div>
 
 <br>
