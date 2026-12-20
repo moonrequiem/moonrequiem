@@ -146,7 +146,7 @@ I adore nature, beautiful details and all the little things that make life speci
   ✧ ─────── ୨ৎ ─────── ✧
   
 <p align="center">  
-**Thank you for visiting my Github heaven.**
+**Thank you for visiting my Github.**
 
 
 
@@ -156,7 +156,6 @@ I adore nature, beautiful details and all the little things that make life speci
 
   ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-  ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-<p align="center">
-<img width="1600" height="120" alt="tumblr_b99d7afecb1a9e2c41c7748e420bb0ad_ddc3ebd0_2048" src="https://github.com/user-attachments/assets/b68cb37a-4a6f-4a21-b67e-f9ddd301c800" />
+  ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+
 
