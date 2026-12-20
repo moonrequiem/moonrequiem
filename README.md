@@ -5,18 +5,14 @@
 <p align="center">
 <img width="1337" height="193" alt="tumblr_f17e963024e8e6b39a4ad96b61590b71_acb8e69d_2048" src="https://github.com/user-attachments/assets/23c407eb-1415-4e9d-a534-e373f3ada5ec" />
 
-<p align="center">
-୨ৎ 𝒲𝑒𝓁𝒸𝑜𝓂𝑒 ୨ৎ
+
 
 
 <div align="center">
 
 # 𓆩 𝒴𝑒𝓋𝒶 𓆪
-### 🪽 𝒶 𝒽𝑒𝒶𝓋𝑒𝓃𝓁𝓎 𝓈𝑜𝓊𝓁
+୨ৎ 𝒲𝑒𝓁𝒸𝑜𝓂𝑒 ୨ৎ
 
-˚₊‧꒰ა ☆ ໒꒱ ‧₊˚
-
-*"Even the smallest things deserve to be noticed."*
 
 ✧ ─────── ୨ৎ ─────── ✧
 
