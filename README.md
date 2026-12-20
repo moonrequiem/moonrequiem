@@ -101,7 +101,7 @@ I adore nature, beautiful details and all the little things that make life speci
 
 </a>
 
-*𓆩♡𓆪 a song beneath the moonlight ☾*
+* a song beneath the moonlight ⏾⋆.˚ *
 
 </div>
 
