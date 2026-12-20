@@ -65,7 +65,7 @@ I adore nature, beautiful details and all the little things that make life speci
 
 <td align="center" width="33%">
 <details>
-<summary>☁𝐃𝐍𝐈</summary>
+<summary>☁️𝐃𝐍𝐈</summary>
 
 <br>
 
