@@ -8,6 +8,120 @@
 <p align="center">
 ୨ৎ 𝒲𝑒𝓁𝒸𝑜𝓂𝑒 ୨ৎ
 
+
+<div align="center">
+
+# 𓆩 𝒴𝑒𝓋𝒶 𓆪
+### 🪽 𝒶 𝒽𝑒𝒶𝓋𝑒𝓃𝓁𝓎 𝓈𝑜𝓊𝓁
+
+˚₊‧꒰ა ☆ ໒꒱ ‧₊˚
+
+*"Even the smallest things deserve to be noticed."*
+
+✧ ─────── ୨ৎ ─────── ✧
+
+</div>
+
+<br>
+
+<table align="center" width="100%">
+<tr>
+<td align="center" width="25%">
+<details>
+<summary>🤍 About</summary>
+
+<br>
+
+**𓆩♡𓆪 About me**
+
+Hello:>! I'm **Yeva** (she/her).
+
+I'm an Aquarius ♒ who loves making new friends!
+
+I adore nature, beautiful details and all the little things that make life special.
+
+♡ Always spreading kindness.
+
+</details>
+</td>
+
+<td align="center" width="25%">
+<details>
+<summary>🪽 Interests</summary>
+
+<br>
+
+**𓆩♡𓆪 Things I love**
+
+୨ৎ Nature
+
+୨ৎ Drawing & art
+
+୨ৎ Anime
+
+୨ৎ Fictional worlds
+
+୨ৎ Beautiful details
+
+୨ৎ Discovering new interests
+
+</details>
+</td>
+
+<td align="center" width="25%">
+<details>
+<summary>୨ৎ Friends</summary>
+
+<br>
+
+**𓆩♡𓆪 Let's connect**
+
+♡ Friendship: Welcome!
+
+♡ DMs: Feel free to say hello.
+
+♡ Collaborations: I'd love to!
+
+♡ Shared interests: Tell me about them!
+
+</details>
+</td>
+
+<td align="center" width="25%">
+<details>
+<summary>☁ Do not interact</summary>
+
+<br>
+
+**𓆩♡𓆪 Please respect my boundaries**
+
+♡ Basic DNI criteria
+
+♡ Disrespectful people
+
+♡ People who spread hate
+
+♡ Toxic behaviour
+
+♡ People who don't respect boundaries
+
+</details>
+</td>
+</tr>
+</table>
+
+<br>
+
+
+
+✧ ─────── ୨ৎ ─────── ✧
+
+**Thank you for visiting my Github heaven.**
+
+𓆩 ୨ৎ ໒꒱ 𓆪
+
+</div>
+```
   
 
 <img width="736" height="491" alt="Bild 3" src="https://github.com/user-attachments/assets/aa415a9c-f810-466e-b556-a09fe9036c4e" />
