@@ -146,7 +146,7 @@ I adore nature, beautiful details and all the little things that make life speci
   ✧ ─────── ୨ৎ ─────── ✧
   
 <p align="center">  
-**Thank you for visiting my Github.**
+**Thank you for visiting my Github. Stay safe! **
 
 
 
