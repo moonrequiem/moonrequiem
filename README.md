@@ -125,6 +125,9 @@ I adore nature, beautiful details and all the little things that make life speci
   
 <p align="center">  
 ✦ Thank you for visiting my Github. Stay safe! ✦
+ <p align="center">  
+  <img width="2048" height="189" alt="tumblr_e2b6da5a1c4049d377470aa497390c1b_74557094_2048" src="https://github.com/user-attachments/assets/4ac6a7e2-56af-4240-bfcf-84b4e7625b83" />
+
 
 
 
